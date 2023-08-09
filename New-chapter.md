@@ -1,0 +1,1 @@
+This is a new chapter in our wiki. Let's see how GitHub hook deals with the new content.
